@@ -1,0 +1,5 @@
+Hello, this is Dr. Jesse's notes.
+Patient 1: John - Malaria
+Patient 2: Jane - Flu
+Patient 3: Alex - Fracture
+End of records.
